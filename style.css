@@ -1,0 +1,96 @@
+
+body{
+    text-align:center;
+    width:100vw;
+    background-color: #3788ed;
+    margin:0;
+    padding:0;
+}
+
+header{
+    top:0;
+    left:0;
+    position:absolute;
+    width:100%;
+    padding-top: 1vh;
+    height:10vh;
+    background-color: #7b7e80;  
+}
+
+nav{
+    height:100vh;
+    display:none;
+    width:50%;
+    position: absolute;
+    z-index:10;
+    background-color: #7b7e80E8;
+}
+
+section{
+    top:10%;
+    height:75vh;
+    width:100%;
+    text-align: left;
+    position: absolute;
+}
+
+footer{
+    left:0;
+    right:0;
+    position:absolute;
+    height:15vh;
+    width:100%;
+    position:fixed;
+    bottom:0;
+    background-color: #7b7e80;
+  
+}
+
+#imagehamburger{
+    float:left;
+    top:25px;
+    left:10px;
+    position:absolute;
+}
+
+#imagephoscon{
+    float:right;
+    top:25px;
+    right:10px;
+    position:absolute;
+   
+}
+
+div{
+    padding: 20px;
+}
+
+.image{
+    float:left;
+    height: 30px;
+    width: 30px;
+
+}
+
+#iconeMeteo{
+    position: absolute;
+    height: 50px;
+    width: 50px;
+    float: left;
+}
+
+#Temp{
+    margin-top: 30px;
+}
+
+#Accueil{
+    display:block;
+}
+
+#Lumiere{
+    display:none;
+}
+
+Button{
+    text-align: center;
+}
